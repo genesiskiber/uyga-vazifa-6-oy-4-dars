@@ -1,0 +1,7 @@
+<h2>Kitoblar ro‘yxati</h2>
+<ul>
+    {% for book in books %}
+        <li>{{ book.title }} — {{ book.author.first_name }} {{ book.author.last_name }}</li>
+    {% endfor %}
+</ul>
+<a href="{% url 'create_book' %}">Yangi kitob qo‘shish</a>
